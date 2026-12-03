@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#650600">
+  <title>Pembayaran — Natal SCC 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="payment.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html#home"><img src="assets/logo-scc.png" alt="Logo SCC"><span>SCC <small>CHRISTMAS 2026</small></span></a>
+    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="index.html#meaning">The Meaning</a><a href="index.html#details">The Details</a><a href="index.html#dresscode">Dress Code</a><a href="pembayaran.html" class="nav-cta">Pembayaran</a></nav>
+  </header>
+  <main class="payment-main">
+    <section class="payment-hero">
+      <p class="eyebrow">SOLAGRATIA CREATIVE COMMUNITY</p>
+      <div class="payment-logos"><img src="assets/logo-scc.png" alt="Logo SCC"><span>✦</span><img src="assets/logo-salib-merpati.png" alt="Simbol salib dan merpati"></div>
+      <p class="overline">CHRISTMAS CELEBRATION 2026</p>
+      <h1>Informasi<br><em>Pembayaran</em></h1>
+      <p class="payment-subtitle">Terang di Tengah Kegelapan · Yohanes 1:5</p>
+    </section>
+    <section class="payment-card">
+      <p class="eyebrow dark">NATAL SCC 2026</p>
+      <h2>QR Pembayaran</h2>
+      <p class="payment-instruction">Scan kode QR di bawah ini untuk melakukan pembayaran.</p>
+      <div class="qr-square">
+        <div class="qr-placeholder">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 5h20v20H5zM9 9v12h12V9zM39 5h20v20H39zM43 9v12h12V9zM5 39h20v20H5zM9 43v12h12V43zM32 5h4v4h-4zM32 13h4v8h-4zM29 29h7v7h-7zM39 32h5v5h-5zM49 30h10v5H49zM32 42h5v5h-5zM40 42h5v5h-5zM49 40h10v5H49zM29 51h7v8h-7zM40 51h5v8h-5zM51 51h8v8h-8z"/></svg>
+          <strong>QR PEMBAYARAN</strong><span>QR Code akan ditampilkan di sini</span>
+        </div>
+      </div>
+      <p class="qr-note">Kami selaku panitia natal mengucapkan terima kasih telah berkontribusi pada pendanaan Natal SCC 2026 ini.</p>
+      <div class="payment-meta"><div><span>TANGGAL ACARA</span><strong>18 Desember 2026</strong></div><div><span>WAKTU</span><strong>16.00 WIB</strong></div></div>
+      <a class="button button-maroon contact-cta" href="https://wa.me/6281332678946?text=Shalom%2C%20saya%20ingin%20bertanya%20mengenai%20pembayaran%20Natal%20SCC%202026." target="_blank" rel="noopener">Hubungi Panitia ↗</a>
+      <p class="contact-number">+62 813-3267-8946</p>
+      <a class="back-link" href="index.html">← Kembali ke Undangan</a>
+    </section>
+  </main>
+  <footer class="footer"><img src="assets/logo-scc.png" alt="Logo SCC"><p class="footer-title">TERANG DI TENGAH KEGELAPAN</p><p>CHRISTMAS CELEBRATION 2026</p><div class="footer-star">✦</div><small>Made with love by Solagratia Creative Community</small></footer>
+  <script>
+    const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+  </script>
+</body></html>
